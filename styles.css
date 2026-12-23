@@ -39,7 +39,9 @@
   height: 22px;
   border: 2px solid #f8f2d1;
   border-radius: 50%;
-  background: radial-gradient(circle, #4d9b43 48%, #244b2c 52%);
+  background: url('images/Grass_Type.png');
+  background-size: cover;
+  background-position: center;
   box-shadow: 0 0 0 2px #527b39;
   content: "";
 }
