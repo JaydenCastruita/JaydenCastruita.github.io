@@ -109,10 +109,16 @@
 }
 
 .card-hp {
+  display: inline-flex;
+  align-items: baseline;
   color: black;
-  font-size: 16px;
+  font-size: 18px;
   white-space: nowrap;
-  transform: translateY(4px);
+  transform: translate(2px, 4px);
+}
+
+.card-hp__label {
+  font-size: 0.65em;
 }
 
 .card-hp--dark {
