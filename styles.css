@@ -141,9 +141,18 @@
 .card-move {
   display: flex;
   justify-content: space-between;
-  align-items: center;
+  align-items: flex-start;
   padding: 4px 0;
-  border-bottom: 1px solid #ccc;
+}
+
+.card-move__text {
+  font-size: 15px;
+  transform: translate(35px, -25px);
+}
+
+.card-move-damage {
+  font-size: 15px;
+  transform: translateY(-25px);
 }
 
 .card-footer {
