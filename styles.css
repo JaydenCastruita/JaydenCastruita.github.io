@@ -132,6 +132,20 @@
   object-fit: contain;
 }
 
+.card-moves {
+  display: flex;
+  flex-direction: column;
+  justify-content:space-evenly;
+}
+
+.card-move {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 4px 0;
+  border-bottom: 1px solid #ccc;
+}
+
 .card-footer {
   display: block;
   padding: 7px 12px;
