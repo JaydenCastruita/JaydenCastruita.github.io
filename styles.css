@@ -42,6 +42,15 @@
   border: 9px solid #e8c547;
 }
 
+.cardbutton--dark {
+  background:
+    radial-gradient(ellipse at 70% 75%, rgba(69, 69, 69, 0.8), transparent 35%),
+    radial-gradient(ellipse at 20% 45%, rgba(105, 105, 105, 0.75), transparent 40%),
+    linear-gradient(135deg, #4a4a4a, #2e2e2e 55%, #1f1f1f);
+  color: #f0f0f0;
+  border: 9px solid #e8c547;
+}
+
 .card-title {
   display: flex;
   align-items: center;
@@ -70,6 +79,10 @@
 
 .card-title--water::after {
   background-image: url("images/Water_Type.png");
+}
+
+.card-title--dark::after {
+  background-image: url("images/Dark_Type.png");
 }
 
 .card-art {
