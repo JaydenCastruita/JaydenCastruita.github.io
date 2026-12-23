@@ -1,13 +1,123 @@
-.button {
-  display: inline-block;
-  padding: 10px 20px;
-  background-color: #007bff;
-  color: white;
+.cardbutton {
+  box-sizing: border-box;
+  display: grid;
+  grid-template-rows: auto 110px 1fr auto;
+  gap: 12px;
+  width: 260px;
+  min-height: 370px;
+  padding: 13px;
+  background:
+    radial-gradient(ellipse at 70% 75%, rgba(255, 232, 69, 0.8), transparent 35%),
+    radial-gradient(ellipse at 20% 45%, rgba(208, 235, 78, 0.75), transparent 40%),
+    linear-gradient(135deg, #a5d850, #5eae43 55%, #4a963f);
+  color: #202718;
   text-decoration: none;
-  border-radius: 5px;
+  border: 9px solid #e8c547;
+  border-radius: 18px;
+  box-shadow:
+    inset 0 0 0 3px #f7f2d2,
+    inset 0 0 0 6px #4e8d3f,
+    0 7px 0 #a77c20,
+    0 12px 22px rgba(0, 0, 0, 0.45);
   font-family: sans-serif;
+  font-weight: bold;
+  transition: transform 160ms ease, box-shadow 160ms ease;
 }
 
-.button:hover {
-  background-color: #0056b3;
+.card-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 28px;
+  padding: 0 5px;
+  font-size: 20px;
+  text-shadow: 0 1px rgba(255, 255, 255, 0.8);
+}
+
+.card-title::after {
+  width: 22px;
+  height: 22px;
+  border: 2px solid #f8f2d1;
+  border-radius: 50%;
+  background: radial-gradient(circle, #4d9b43 48%, #244b2c 52%);
+  box-shadow: 0 0 0 2px #527b39;
+  content: "";
+}
+
+.card-art {
+  box-sizing: border-box;
+  display: grid;
+  place-items: center;
+  min-height: 10px;
+  border: 5px solid #aab0a5;
+  overflow: hidden;
+  border-radius: 8px;
+  background: linear-gradient(145deg, #fff 0%, #f6f7f4 75%, #e0e4df 100%);
+  box-shadow:
+    inset 0 0 0 2px #fff,
+    0 2px 4px rgba(0, 0, 0, 0.35);
+}
+
+.card-art img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.card-footer {
+  display: block;
+  padding: 7px 12px;
+  border: 2px solid #9fa49d;
+  border-radius: 999px;
+  background: linear-gradient(#fff, #d5d9d4 48%, #f8f8f6 52%, #bfc4be);
+  color: #252923;
+  font-size: 12px;
+  text-align: center;
+  text-transform: uppercase;
+  box-shadow: 0 2px 3px rgba(0, 0, 0, 0.25);
+}
+
+.cardbutton:hover {
+  transform: translateY(-5px);
+  box-shadow:
+    inset 0 0 0 3px #f7f2d2,
+    inset 0 0 0 6px #4e8d3f,
+    0 9px 0 #a77c20,
+    0 16px 26px rgba(0, 0, 0, 0.5);
+}
+
+.cardbutton:focus-visible {
+  outline: 3px solid white;
+  outline-offset: 4px;
+}
+
+.card-list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 32px;
+  min-height: 100vh;
+  padding: 32px;
+  box-sizing: border-box;
+}
+
+.background {
+  background-image: url('images/BlackCanvas.jpg');
+  background-size: cover;
+  background-position: center;
+  margin: 0;
+  min-height: 100vh;
+}
+
+@media (max-width: 560px) {
+  .card-list {
+    gap: 24px;
+    padding: 24px 16px;
+  }
+
+  .cardbutton {
+    width: min(260px, 100%);
+  }
 }
