@@ -24,6 +24,24 @@
   transition: transform 160ms ease, box-shadow 160ms ease;
 }
 
+.cardbutton--water {
+  background:
+    radial-gradient(ellipse at 70% 75%, rgba(69, 232, 255, 0.8), transparent 35%),
+    radial-gradient(ellipse at 20% 45%, rgba(78, 208, 235, 0.75), transparent 40%),
+    linear-gradient(135deg, #50a5d8, #438fae 55%, #3f8496);
+  color: #202718;
+  border: 9px solid #e8c547;
+}
+
+.cardbutton--grass {
+  background:
+    radial-gradient(ellipse at 70% 75%, rgba(255, 232, 69, 0.8), transparent 35%),
+    radial-gradient(ellipse at 20% 45%, rgba(208, 235, 78, 0.75), transparent 40%),
+    linear-gradient(135deg, #a5d850, #5eae43 55%, #4a963f);
+  color: #202718;
+  border: 9px solid #e8c547;
+}
+
 .card-title {
   display: flex;
   align-items: center;
@@ -39,11 +57,19 @@
   height: 22px;
   border: 2px solid #f8f2d1;
   border-radius: 50%;
-  background: url('images/Grass_Type.png');
-  background-size: cover;
   background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
   box-shadow: 0 0 0 2px #527b39;
   content: "";
+}
+
+.card-title--grass::after {
+  background-image: url("images/Grass_Type.png");
+}
+
+.card-title--water::after {
+  background-image: url("images/Water_Type.png");
 }
 
 .card-art {
