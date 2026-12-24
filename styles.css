@@ -165,21 +165,24 @@
 
 .card-move__text {
   min-width: 0;
-  padding-left: 6px;
-  font-size: 15px;
+  font-size: 13px;
+  padding-left: 10px;
   overflow-wrap: anywhere;
 }
 
 .card-move-description {
   grid-column: 1 / -1;
   min-width: 0;
-  padding: 0 6px;
+  margin-right: -3px;
+  padding-left: 3px;
   font-size: 8px;
+  text-align: justify;
   overflow-wrap: anywhere;
 }
 
 .card-move-damage {
-  font-size: 15px;
+  font-size: 13px;
+  transform: translateX(3px);
 }
 
 .card-footer {
