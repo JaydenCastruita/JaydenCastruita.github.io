@@ -88,6 +88,7 @@
 
 .card-title--water::after {
   background-image: url("images/Water_Type.png");
+  background-size: 148%;
 }
 
 .card-title--dark::after {
@@ -156,6 +157,10 @@
   width: 16px;
   height: 16px;
   object-fit: contain;
+}
+
+.card-move__energy-icon--water {
+  transform: scale(1.48);
 }
 
 .card-move__text {
