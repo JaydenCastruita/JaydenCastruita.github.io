@@ -166,8 +166,8 @@
 
 .card-move__text {
   min-width: 0;
-  font-size: 13px;
-  padding-left: 10px;
+  font-size: 12px;
+  padding-left: 23px;
   overflow-wrap: anywhere;
 }
 
@@ -182,7 +182,7 @@
 }
 
 .card-move-damage {
-  font-size: 13px;
+  font-size: 12px;
   transform: translateX(3px);
 }
 
