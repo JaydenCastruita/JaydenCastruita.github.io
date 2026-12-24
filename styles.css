@@ -142,8 +142,8 @@
 
 .card-move {
   display: grid;
-  grid-template-columns: 34px minmax(0, 1fr) auto;
-  gap: 2px;
+  grid-template-columns: 52px minmax(0, 1fr) max-content;
+  gap: 2px 4px;
   align-items: flex-start;
   padding: 4px 5px 4px 0;
   transform: translateY(-14px);
@@ -168,7 +168,7 @@
 .card-move__text {
   min-width: 0;
   font-size: 12px;
-  padding-left: 23px;
+  padding-left: 3px;
   overflow-wrap: anywhere;
 }
 
