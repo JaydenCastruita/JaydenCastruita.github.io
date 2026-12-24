@@ -163,7 +163,7 @@
 
 .card-move {
   display: grid;
-  grid-template-columns: 52px minmax(0, 1fr) max-content;
+  grid-template-columns: minmax(52px, max-content) minmax(0, 1fr) max-content;
   gap: 2px 4px;
   align-items: flex-start;
   padding: 4px 5px 4px 0;
