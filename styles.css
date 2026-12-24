@@ -159,7 +159,8 @@
   object-fit: contain;
 }
 
-.card-move__energy-icon--water {
+.card-move__energy-icon--water,
+.card-move__energy-icon--normal {
   transform: scale(1.48);
 }
 
