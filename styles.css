@@ -275,6 +275,17 @@
   min-height: 100vh;
 }
 
+.subpage {
+  display: flex;
+  flex-direction: column;
+}
+
+.page-footer {
+  margin-top: auto;
+  padding: 24px;
+  text-align: center;
+}
+
 @media (max-width: 560px) {
   .card-list {
     gap: 24px;
