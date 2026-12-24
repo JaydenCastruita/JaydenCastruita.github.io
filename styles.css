@@ -143,7 +143,7 @@
   grid-template-columns: 34px minmax(0, 1fr) auto;
   gap: 2px;
   align-items: flex-start;
-  padding: 4px 0;
+  padding: 4px 5px 4px 0;
   transform: translateY(-14px);
 }
 
@@ -159,8 +159,10 @@
 }
 
 .card-move__text {
+  min-width: 0;
+  padding-left: 6px;
   font-size: 15px;
-  transform: translateX(18px);
+  overflow-wrap: anywhere;
 }
 
 .card-move-description {
@@ -173,7 +175,6 @@
 
 .card-move-damage {
   font-size: 15px;
-  transform: translateX(-5px);
 }
 
 .card-footer {
