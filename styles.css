@@ -51,6 +51,19 @@
   border: 9px solid #e8c547;
 }
 
+.cardbutton--fighting {
+  background:
+    radial-gradient(ellipse at 70% 75%, rgba(255, 69, 69, 0.8), transparent 35%),
+    radial-gradient(ellipse at 20% 45%, rgba(235, 78, 78, 0.75), transparent 40%),
+    linear-gradient(135deg, #d85050, #ae4343 55%, #963f3f);
+  color: #202718;
+  border: 9px solid #e8c547;
+}
+/* 
+.cardbutton--fighting .card-title {
+  text-shadow: 0 1px 2px #fff;
+} */
+
 .cardbutton--dark .card-title {
   text-shadow: 0 1px 2px #111;
 }
@@ -93,6 +106,10 @@
 
 .card-title--dark::after {
   background-image: url("images/Dark_Type.png");
+}
+
+.card-title--fighting::after {
+  background-image: url("images/Fighting_Type.png");
 }
 
 .card-art {
@@ -165,7 +182,8 @@
 }
 
 .card-move__energy-icon--water,
-.card-move__energy-icon--normal {
+.card-move__energy-icon--normal,
+.card-move__energy-icon--fighting {
   transform: scale(1.48);
 }
 
