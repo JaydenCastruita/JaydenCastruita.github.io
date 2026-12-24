@@ -134,6 +134,10 @@
   object-fit: contain;
 }
 
+.card-art__about {
+  object-position: center calc(50% - 16px);
+}
+
 .card-moves {
   display: flex;
   flex-direction: column;
