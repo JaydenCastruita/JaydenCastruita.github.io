@@ -286,6 +286,11 @@
   text-align: center;
 }
 
+.page-content {
+  color: white;
+  padding: 0 16px;
+}
+
 @media (max-width: 560px) {
   .card-list {
     gap: 24px;
