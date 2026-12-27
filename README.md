@@ -12,7 +12,8 @@ Open `index.html` in a browser. The site uses HTML and CSS and does not require 
 
 - `index.html` - homepage and card content
 - `styles.css` - card styles and responsive layout
-- `vintage.html` - Vintage page
+- `vintage.html` - vintage page
+- `aboutme.html` - about me page
 - `images/` - card artwork, type icons, and background
 
 ## Updating the cards
