@@ -16,17 +16,17 @@
 
 @font-face {
   font-family: Pokemon_Solid;
-  src: url('fonts/Pokemon Solid.ttf');
+  src: url('Fonts/Pokemon Solid.ttf');
 }
 
 @font-face {
   font-family: Pokemon_Hollow;
-  src: url('fonts/Pokemon Hollow.ttf');
+  src: url('Fonts/Pokemon Hollow.ttf');
 }
 
 @font-face {
   font-family: Futura Heavy;
-  src: url('fonts/Futura Heavy.otf');
+  src: url('Fonts/Futura Heavy.otf');
 }
 
 .cardbutton {
