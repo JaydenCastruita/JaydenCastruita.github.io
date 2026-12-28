@@ -58,19 +58,13 @@
 
 .cardbutton--water {
   --card-inner-border: #236581;
-  background:
-    radial-gradient(ellipse at 70% 75%, rgba(69, 232, 255, 0.8), transparent 35%),
-    radial-gradient(ellipse at 20% 45%, rgba(78, 208, 235, 0.75), transparent 40%),
-    linear-gradient(135deg, #50a5d8, #438fae 55%, #3f8496);
+  background-image: url('images/Water_Type_Background.jpg');
   color: #202718;
   border: 9px solid #e8c547;
 }
 
 .cardbutton--grass {
-  background:
-    radial-gradient(ellipse at 70% 75%, rgba(255, 232, 69, 0.8), transparent 35%),
-    radial-gradient(ellipse at 20% 45%, rgba(208, 235, 78, 0.75), transparent 40%),
-    linear-gradient(135deg, #a5d850, #5eae43 55%, #4a963f);
+  background-image: url('images/Grass_Type_Background.jpeg');
   color: #202718;
   border: 9px solid #e8c547;
 }
@@ -87,17 +81,10 @@
 
 .cardbutton--fighting {
   --card-inner-border: #9c3434;
-  background:
-    radial-gradient(ellipse at 70% 75%, rgba(255, 69, 69, 0.8), transparent 35%),
-    radial-gradient(ellipse at 20% 45%, rgba(235, 78, 78, 0.75), transparent 40%),
-    linear-gradient(135deg, #d85050, #ae4343 55%, #963f3f);
+  background-image: url('images/Fighting_Type_Background.png');
   color: #202718;
   border: 9px solid #e8c547;
 }
-/* 
-.cardbutton--fighting .card-title {
-  text-shadow: 0 1px 2px #fff;
-} */
 
 .cardbutton--dark .card-title {
   text-shadow: 0 1px 2px #111;
