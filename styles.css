@@ -326,7 +326,7 @@
 
 .vintage-background {
   background-image: 
-    radial-gradient(circle at 20% 20%, #3265f4, #929497),
+    radial-gradient(circle at 20% 20%, #3265f4, #0b2853),
     radial-gradient(circle at 80% 80%, #1a347e, #3265f4),
     radial-gradient(circle at 50% 50%, #3265f4, #010f38);
 }
