@@ -24,6 +24,11 @@
   src: url('fonts/Pokemon Hollow.ttf');
 }
 
+@font-face {
+  font-family: Futura Heavy;
+  src: url('fonts/Futura Heavy.otf');
+}
+
 .cardbutton {
   --card-inner-border: #4e8d3f;
   box-sizing: border-box;
@@ -110,6 +115,7 @@
 }
 
 .card-title__text {
+  font-family: Futura Heavy;
   transform: translate(-6px, 4px);
 }
 
