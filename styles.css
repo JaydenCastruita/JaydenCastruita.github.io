@@ -289,6 +289,20 @@
 .page-content {
   color: white;
   padding: 0 16px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.vintage-page {
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  color: rgb(255, 255, 255);
+  -webkit-text-stroke-width: .5px;
+  -webkit-text-stroke-color: rgb(38, 64, 114);
+  padding: 26px 26px;
+}
+
+.vintage-background {
+  background-color: #3265f4;
+  background-image: none;
 }
 
 @media (max-width: 560px) {
