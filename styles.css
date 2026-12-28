@@ -305,8 +305,10 @@
 }
 
 .vintage-background {
-  background-color: #3265f4;
-  background-image: none;
+  background-image: 
+    radial-gradient(circle at 20% 20%, #3265f4, #1a347e),
+    radial-gradient(circle at 80% 80%, #1a347e, #3265f4),
+    radial-gradient(circle at 50% 50%, #3265f4, #1a347e);
 }
 
 @media (max-width: 560px) {
