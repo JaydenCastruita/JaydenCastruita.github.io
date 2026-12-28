@@ -326,7 +326,7 @@
 
 .slideshow-group {
   width: min(400px, 100%);
-  margin: 24px auto 0 50px;
+  margin: 100px auto 0 50px;
 }
 
 /* Slideshow container */
@@ -406,6 +406,14 @@
 .fade {
   animation-name: fade;
   animation-duration: 1.5s;
+}
+
+.vintage img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  border: 2.5px solid white;
 }
 
 @keyframes fade {
