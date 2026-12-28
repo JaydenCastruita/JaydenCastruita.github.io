@@ -12,6 +12,17 @@
 .button:hover {
   background-color: #2853D1;
   color: white;
+  background-color: #3265f4;
+}
+
+@font-face {
+  font-family: Pokemon_Solid;
+  src: url('fonts/Pokemon Solid.ttf');
+}
+
+@font-face {
+  font-family: Pokemon_Hollow;
+  src: url('fonts/Pokemon Hollow.ttf');
 }
 
 .cardbutton {
@@ -297,18 +308,27 @@
 }
 
 .vintage-page {
-  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-  color: rgb(255, 255, 255);
-  -webkit-text-stroke-width: .5px;
-  -webkit-text-stroke-color: rgb(38, 64, 114);
   padding: 26px 26px;
+}
+
+.vintage-page__body {
+  font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  color: white;
+}
+
+.vintage-page__title {
+  font-family: Pokemon_Solid;
+  color: #FFDE00;
+  -webkit-text-stroke-width: .5px;
+  -webkit-text-stroke-color: #B3A125;
+
 }
 
 .vintage-background {
   background-image: 
-    radial-gradient(circle at 20% 20%, #3265f4, #1a347e),
+    radial-gradient(circle at 20% 20%, #3265f4, #929497),
     radial-gradient(circle at 80% 80%, #1a347e, #3265f4),
-    radial-gradient(circle at 50% 50%, #3265f4, #1a347e);
+    radial-gradient(circle at 50% 50%, #3265f4, #010f38);
 }
 
 @media (max-width: 560px) {
