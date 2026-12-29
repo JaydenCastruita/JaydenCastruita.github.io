@@ -441,3 +441,14 @@
   from {opacity: .4}
   to {opacity: 1}
 }
+
+@media (max-width: 560px) {
+  .vintage-page__body {
+    padding: 0 16px;
+  }
+
+  .slideshow-group {
+    width: min(400px, calc(100% - 32px));
+    margin: 40px auto 0 16px;
+  }
+}
