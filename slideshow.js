@@ -29,3 +29,15 @@ document.querySelectorAll(".slideshow-group").forEach((group) => {
 
   showSlide(0);
 });
+
+document.querySelectorAll(".mySlides").forEach((slide) => {
+  const image = slide.querySelector("img");
+
+  slide.addEventListener("pointermove", (event) => {
+    if (event.pointerType !== "mouse") return;
+
+    const box = slide.getBoundingClientRect();
+    slide.style.setProperty("--zoom-x", `${(event.clientX - box.left) / box.width * 100}%`);
+    slide.style.setProperty("--zoom-y", `${(event.clientY - box.top) / box.height * 100}%`);
+  });
+});
