@@ -311,11 +311,13 @@
 
 .vintage-page {
   padding: 26px 26px;
+  text-align: center;
 }
 
 .vintage-page__body {
   font-family: Futura Heavy;
   color: black;
+  padding: 0 275px;
 }
 
 .vintage-page__title {
