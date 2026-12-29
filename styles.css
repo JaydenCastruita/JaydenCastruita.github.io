@@ -452,3 +452,34 @@
     margin: 40px auto 0 16px;
   }
 }
+
+.vintage-layout {
+  display: flex;
+  align-items: flex-start;
+  gap: 32px;
+  margin: 100px 100px 0;
+}
+
+.vintage-layout .slideshow-group {
+  flex: 0 1 400px;
+  min-width: 0;
+  margin: 0;
+}
+
+.vintage-description {
+  flex: 1;
+  font-family: Futura Heavy;
+  font-size: 23px;
+}
+
+@media (max-width: 700px) {
+  .vintage-layout {
+    flex-direction: column;
+    margin: 40px 16px 0;
+  }
+
+  .vintage-layout .slideshow-group {
+    flex: none;
+    width: min(400px, 100%);
+  }
+}
