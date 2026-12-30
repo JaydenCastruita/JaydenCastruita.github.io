@@ -500,11 +500,14 @@
   }
 
   .mySlides img {
-    cursor: zoom-in;
     transform-origin: var(--zoom-x, 50%) var(--zoom-y, 50%);
   }
 
   .mySlides:hover img {
     transform: scale(3);
   }
+}
+
+.custom-cursor {
+  cursor: url(images/infernape-cursor.png), auto;
 }
