@@ -36,10 +36,6 @@
   width: 260px;
   min-height: 370px;
   padding: 13px;
-  background:
-    radial-gradient(ellipse at 70% 75%, rgba(255, 232, 69, 0.8), transparent 35%),
-    radial-gradient(ellipse at 20% 45%, rgba(208, 235, 78, 0.75), transparent 40%),
-    linear-gradient(135deg, #a5d850, #5eae43 55%, #4a963f);
   color: #202718;
   text-decoration: none;
   border: 11.5px solid #e8c547;
