@@ -28,6 +28,11 @@
   src: url('Fonts/Futura Heavy.otf');
 }
 
+@font-face {
+  font-family: Bauhaus;
+  src: url('Fonts/Bauhaus 93 Regular.ttf');
+}
+
 .cardbutton {
   box-sizing: border-box;
   display: grid;
@@ -72,6 +77,12 @@
   border: 9px solid #e8c547;
 }
 
+.cardbutton--trainer {
+  background-image: 
+    linear-gradient(rgba(0, 0, 0, 0.11), rgba(0, 0, 0, 0.11)), 
+    url("images/Trainer_Background.avif");
+}
+
 .cardbutton--dark .card-title {
   text-shadow: 0 1px 2px #111;
 }
@@ -91,6 +102,20 @@
   font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
   transform:  translate(-4px, -11px)
               scaleY(1.1);
+}
+
+.card-title__text--trainer {
+  font-family: Bauhaus;
+  color: #000;
+  text-align: center;
+  font-size: 24px;
+  grid-column: 1 / -1;
+  translate: 0;
+  transform: translateY(-36px) scaleY(1.1);
+}
+
+.card-title--trainer::after {
+  content: none;
 }
 
 .card-title__evolution {
@@ -140,6 +165,10 @@
   background-image: url("images/Fighting_Type.png");
   background-size: 148%;
   transform: translate(10px, -16px);
+}
+
+.card-title--trainer::after {
+  content: none;
 }
 
 .card-art {
@@ -603,4 +632,65 @@
 
 .vintage-sources a:hover {
   color: gray;
+}
+
+.card-art__about,
+.rectangle {
+  grid-area: 1 / 1;
+}
+
+.rectangle {
+  width: 200px;
+  height: 40px;
+  background-image: url('images/Gold_Texture.avif');
+  background-size: cover;
+  background-position: center;
+  box-shadow:
+        inset 2px 2px 4px rgba(255, 255, 255, 0.822),
+        inset -2px -2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.card-title--trainer .rectangle,
+.card-title--trainer .card-title__text--trainer {
+  grid-area: 1 / 1 / 2 / -1;
+}
+
+.card-title--trainer .rectangle {
+  justify-self: center;
+}
+
+.card-title--trainer .card-title__text--trainer {
+  position: relative;
+  z-index: 1;
+  transform: none;
+}
+
+.trainer-art {
+  grid-area: 2 / 1 / 3 / -1;
+  justify-self: center;
+  overflow: hidden;
+  aspect-ratio: 4 / 2;
+  width: 200px;
+  place-items: center;
+  display: grid;
+  transform: translate(0px, 15px);
+}
+
+.trainer-art img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  translate: 0 -15px;
+}
+
+.trainer-art::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  box-shadow:
+        inset -2px 2px 4px rgba(0, 0, 0, 0.5),
+        inset 2px -2px 4px rgba(255, 255, 255, 0.7);
 }
