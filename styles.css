@@ -357,6 +357,7 @@
 /* Slideshow container */
 .slideshow-container {
   position: relative;
+  border: 3.5px solid black;
 }
 
 /* Hide the images by default */
@@ -442,7 +443,6 @@
   width: 100%;
   aspect-ratio: 3 / 4;
   object-fit: cover;
-  border: 2.5px solid white;
 }
 
 @keyframes fade {
