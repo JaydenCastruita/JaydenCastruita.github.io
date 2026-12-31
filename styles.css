@@ -475,6 +475,7 @@
   font-size: 28px;
   translate: 0 -37px;
   margin: 8px;
+  text-align: justify;
 }
 
 @media (max-width: 700px) {
