@@ -506,3 +506,56 @@
 .custom-cursor {
   cursor: url(images/infernape-cursor.png), auto;
 }
+
+.collection-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 0 16px;
+}
+
+.collection-item {
+  color: #222;
+  text-align: center;
+  text-decoration: none;
+}
+
+.collection-item img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  margin-bottom: 8px;
+}
+
+@media (max-width: 700px) {
+  .collection-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.captions_for_clothes {
+  display: block;
+  margin-top: 8px;
+  font-size: 16px;
+  font-family: Futura Heavy;
+}
+
+.thin_rectangle {
+  width: 75%;
+  height: 2px;
+  background-color: #000;
+  margin: 26px 0;
+  margin-left: auto;
+  margin-right: auto;
+  translate: 0 10px;
+}
+
+.vintage-title {
+  text-align: center;
+  font-family: Futura Heavy;
+  font-size: 32px;
+  translate: 0 45px;
+}
