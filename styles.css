@@ -584,3 +584,23 @@
   margin: 4px 0 0;
   font-size: 15px;
 }
+
+.vintage-sources {
+  font-size: 20px;
+  font-family: Futura Heavy;
+}
+
+.vintage-sources--title {
+  font-size: 28px;
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+.vintage-sources a {
+  color: black;
+  text-decoration: none;
+}
+
+.vintage-sources a:hover {
+  color: gray;
+}
